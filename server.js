@@ -25,6 +25,8 @@ app.get("/", (req, res) => {
     <ul>
       ${files.map(f => `<li><a href="/${f}" target="_blank">${f}</a></li>`).join("")}
     </ul>
+    <!-- 🍅 Pomidorek pilnuje, żeby nikt nie zajrzał do tajny.html -->
+    <p style="font-size: 0.8em; color: tomato;">Zrobione z pomidorkiem 🍅</p>
   `);
 });
 
